@@ -1,34 +1,54 @@
-# Asset Credits
+# Digital Signal — Asset Credits
 
-All header, footer, and badge SVGs in this folder were composed for this profile. Third-party logos inside the badges come from the sources below. Logos and product names are trademarks of their respective owners and are used only to identify the technology; no endorsement is implied.
+Review date: 2026-12-03.
 
-## Logo sources
+The custom profile graphics identify tools and learning activities only. No endorsement, university enrollment or equal proficiency is implied. Trademark rights remain with their respective owners. An icon library's license does not grant unrestricted trademark rights.
 
-| Source | Version | License | Used for |
-|---|---|---|---|
-| [Devicon](https://github.com/devicons/devicon) | v2.18.0 | MIT | Python, C, JavaScript, TypeScript, FastAPI, SQLite, PostgreSQL, HTML5, CSS3, React, Next.js, Node.js, Git, GitHub, GitHub Actions, Docker, Visual Studio Code, LinkedIn |
-| [Simple Icons](https://github.com/simple-icons/simple-icons) | v16.39.0 | CC0 1.0 | n8n, Zoho, HubSpot, Shopify, Meta, WhatsApp, Google Analytics, Google Tag Manager, Linux, Coursera |
+## Active technology inventory
 
-## Brand colors
+| Asset | Recorded provenance | Verification status |
+| --- | --- | --- |
+| python | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| c | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| javascript | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| typescript | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| fastapi | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| sqlite | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| postgresql | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| rest-apis | Custom generic technical symbol | Not a branded product |
+| html5 | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| css3 | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| react | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| nextjs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| nodejs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| apollo-io | [statussy SVG mirror](https://github.com/SmartScaleAI/statussy/blob/main/public/logos/apollo.svg); [Apollo identity](https://www.apollo.io/tech-blog/a-fresh-look-at-apollo-elevating-our-visual-identity) | Brand refresh applied; direct official file and exact color not independently confirmed |
+| apollo-io-api | [statussy SVG mirror](https://github.com/SmartScaleAI/statussy/blob/main/public/logos/apollo.svg); [Apollo identity](https://www.apollo.io/tech-blog/a-fresh-look-at-apollo-elevating-our-visual-identity) | Brand refresh applied; direct official file and exact color not independently confirmed |
+| n8n | [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/n8n/official-icon.svg); [n8n guidelines](https://guidelines.n8n.design/logo) | Updated symbol; custom badge not official lockup |
+| zoho-crm | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| hubspot | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| shopify-liquid | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| meta-business-manager | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| meta-business-suite | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| meta-for-developers | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| whatsapp-business-cloud-api | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| webhooks | Custom generic technical symbol | Not a branded product |
+| google-analytics-4 | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| google-tag-manager | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| git | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| github | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| github-actions | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| docker | [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/docker/official-lockup-horizontal.svg); [Docker guidelines](https://www.docker.com/company/newsroom/media-resources/) | Updated lockup; clear space/rendering not verified |
+| linux | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| vscode | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 
-Badge label colors use the brand hex values published in Simple Icons v16.39.0, except: CSS3 `#1572B6` (CSS3 shield), Visual Studio Code `#007ACC`, LinkedIn `#0A66C2`, Harvard crimson `#A51C30`, MIT red `#A31F34`, University of Michigan blue `#00274C`.
+Library references: [Devicon](https://github.com/devicons/devicon), [Simple Icons](https://github.com/simple-icons/simple-icons). Badge backgrounds are custom presentation colors, not a verified official palette inventory. Meta product labels use the shared Meta mark. LinkedIn uses the inherited Devicon asset.
 
-## Documented fallbacks
+Additional official policy references: [Python](https://www.python.org/psf/trademarks/), [Node.js](https://nodejs.org/en/about/branding/), [PostgreSQL](https://www.postgresql.org/about/policies/trademarks/). These policies were located during review; individual vector matching and full usage compliance remain pending.
 
-| Item | Fallback | Reason |
-|---|---|---|
-| Apollo.io, Apollo.io API | Neutral radar icon, slate `#334155` | No openly licensed official logo available in maintained icon sets |
-| REST APIs, Webhooks | Neutral technical icons, slate `#334155` | Generic concepts, not brands |
-| OSSU, MIT 6.100L, CS50P | Neutral cap, book, and award icons with institution colors | Institutional logos are not available under an open license |
-| Linux | Simple Icons Tux in black | The full-color Devicon Tux is too large for a badge |
+## Academic identity
 
-## Visual refresh — December 3, 2026
+The academic roadmap uses custom graphics. Certificate badges use generic award symbols with institution-associated colors, not official university logos. Harvard and MIT restrict use of their marks on third-party sites; do not add institutional marks without appropriate authorization. See [Harvard policy](https://trademark.harvard.edu/frequently-asked-questions-use-of-harvards-name) and [MIT policy](https://support.learn.mit.edu/hc/en-us/articles/42909848531739-Can-I-use-the-MIT-logo-on-my-site). Michigan and other institution-specific permissions have not been established. Credential links identify the actual courses.
 
-The badges retain their source logos and brand accent colors unless noted below. The common neutral surface is a presentation choice, not a brand color. Docker and n8n marks were replaced with the Simple Icons develop SVG paths reviewed on this date; these are library-derived assets, not direct official downloads. Official references: [Docker brand guidelines](https://www.docker.com/company/newsroom/media-resources/) and [n8n brand guidelines](https://guidelines.n8n.design/logo). Other logo assets have not been individually re-verified against current official brand kits. The logo source table above records the original source inventory; Docker and n8n now use the replacement paths noted here.
+## Original graphics
 
-## Digital Signal brand corrections — 2026-12-03
-
-- Apollo.io / Apollo.io API: [Apollo visual identity](https://www.apollo.io/tech-blog/a-fresh-look-at-apollo-elevating-our-visual-identity), [claimed Brandfetch profile](https://brandfetch.com/apollo.io), vector paths from [statussy](https://github.com/SmartScaleAI/statussy/blob/main/public/logos/apollo.svg), restored to the source-documented dark fill #1F1F1E. Yellow background #EBF212 from Brandfetch. Same brand for API; no separate product logo implied.
-- Docker: [official guidelines](https://www.docker.com/company/newsroom/media-resources/), unmodified horizontal lockup paths from [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/docker/official-lockup-horizontal.svg), Ether on Base, displayed at 24px mark height within 42px artwork. Full spacing compliance has not been visually verified.
-- n8n: [official logo guidelines](https://guidelines.n8n.design/logo), black symbol paths from [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/n8n/official-icon.svg). Custom identifying label, not official lockup. Pink badge background from prior palette.
-- Brand marks identify tools only; no endorsement implied. Remaining marks retain earlier provenance and have not been individually verified against current official kits.
+Branding, academic roadmap and engineering symbols are custom SVG compositions. No blanket license for third-party marks is asserted.
