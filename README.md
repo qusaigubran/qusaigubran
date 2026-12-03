@@ -1,8 +1,6 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/orbital/hero-dark-mobile.svg">
-  <source media="(max-width: 767px)" srcset="./assets/orbital/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital/hero-dark.svg">
-  <img src="./assets/orbital/hero-light.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
+  <source media="(max-width: 767px)" srcset="./assets/signal/hero-mobile.svg">
+  <img src="./assets/signal/hero.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
 </picture>
 
 <p align="center"><a href="#about-me">About</a> · <a href="#engineering-dashboard">Engineering</a> · <a href="#academic-roadmap">Academic</a> · <a href="#technologies--tools">Tech Stack</a> · <a href="#course-certificates">Certificates</a> · <a href="https://www.linkedin.com/in/qusaigubran/">LinkedIn</a></p>
@@ -14,10 +12,10 @@ I work in **data operations and automation** while studying computer science thr
 ## Engineering Dashboard
 
 <p align="center">
-<img src="./assets/orbital/focus-data.svg" width="65" alt="Data operations">
-<img src="./assets/orbital/focus-automation.svg" width="65" alt="Automation and APIs">
-<img src="./assets/orbital/focus-code.svg" width="65" alt="Programming">
-<img src="./assets/orbital/focus-security.svg" width="65" alt="Secure engineering">
+<img src="./assets/signal/focus-data.svg" width="145" alt="Data operations">
+<img src="./assets/signal/focus-automation.svg" width="145" alt="Automation and APIs">
+<img src="./assets/signal/focus-code.svg" width="145" alt="Programming">
+<img src="./assets/signal/focus-security.svg" width="145" alt="Secure engineering">
 </p>
 
 **Data Operations** — Processing, extraction, enrichment and data quality.  
@@ -27,10 +25,7 @@ I work in **data operations and automation** while studying computer science thr
 
 ## Academic Roadmap
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital/roadmap-dark.svg">
-  <img src="./assets/orbital/roadmap-light.svg" width="100%" alt="Four learning areas: OSSU, MIT 6.100L, mathematics and algorithms, engineering and security">
-</picture>
+<img src="./assets/signal/roadmap.svg" width="100%" alt="Four academic learning areas">
 
 1. **[OSSU Computer Science](https://github.com/ossu/computer-science)** — Self-directed curriculum.
 2. **MIT 6.100L** — Current focus: introduction to computer science and Python.
@@ -44,82 +39,68 @@ I work in **data operations and automation** while studying computer science thr
 **Programming Languages**
 
 <p>
-<img src="./assets/orbital/icons/python.svg" width="36" height="36" alt="Python" title="Python">
-<img src="./assets/orbital/icons/c.svg" width="36" height="36" alt="C" title="C">
-<img src="./assets/orbital/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
-<img src="./assets/orbital/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
-<br>
-<sub>Python · C · JavaScript · TypeScript</sub>
+<img src="./assets/signal/tools/python.svg" height="30" alt="Python">
+<img src="./assets/signal/tools/c.svg" height="30" alt="C">
+<img src="./assets/signal/tools/javascript.svg" height="30" alt="JavaScript">
+<img src="./assets/signal/tools/typescript.svg" height="30" alt="TypeScript">
 </p>
 
 **Backend & Databases**
 
 <p>
-<img src="./assets/orbital/icons/fastapi.svg" width="36" height="36" alt="FastAPI" title="FastAPI">
-<img src="./assets/orbital/icons/sqlite.svg" width="36" height="36" alt="SQLite" title="SQLite">
-<img src="./assets/orbital/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
-<img src="./assets/orbital/icons/rest-apis.svg" width="36" height="36" alt="REST APIs" title="REST APIs">
-<br>
-<sub>FastAPI · SQLite · PostgreSQL · REST APIs</sub>
+<img src="./assets/signal/tools/fastapi.svg" height="30" alt="FastAPI">
+<img src="./assets/signal/tools/sqlite.svg" height="30" alt="SQLite">
+<img src="./assets/signal/tools/postgresql.svg" height="30" alt="PostgreSQL">
+<img src="./assets/signal/tools/rest-apis.svg" height="30" alt="REST APIs">
 </p>
 
 **Frontend Development**
 
 <p>
-<img src="./assets/orbital/icons/html5.svg" width="36" height="36" alt="HTML5" title="HTML5">
-<img src="./assets/orbital/icons/css3.svg" width="36" height="36" alt="CSS3" title="CSS3">
-<img src="./assets/orbital/icons/react.svg" width="36" height="36" alt="React" title="React">
-<img src="./assets/orbital/icons/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js">
-<img src="./assets/orbital/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
-<br>
-<sub>HTML5 · CSS3 · React · Next.js · Node.js</sub>
+<img src="./assets/signal/tools/html5.svg" height="30" alt="HTML5">
+<img src="./assets/signal/tools/css3.svg" height="30" alt="CSS3">
+<img src="./assets/signal/tools/react.svg" height="30" alt="React">
+<img src="./assets/signal/tools/nextjs.svg" height="30" alt="Next.js">
+<img src="./assets/signal/tools/nodejs.svg" height="30" alt="Node.js">
 </p>
 
 **Data & Automation**
 
 <p>
-<img src="./assets/orbital/icons/apollo-io.svg" width="36" height="36" alt="Apollo.io" title="Apollo.io">
-<img src="./assets/orbital/icons/apollo-io-api.svg" width="36" height="36" alt="Apollo.io API" title="Apollo.io API">
-<img src="./assets/orbital/icons/n8n.svg" width="36" height="36" alt="n8n" title="n8n">
-<img src="./assets/orbital/icons/zoho-crm.svg" width="36" height="36" alt="Zoho CRM" title="Zoho CRM">
-<img src="./assets/orbital/icons/hubspot.svg" width="36" height="36" alt="HubSpot" title="HubSpot">
-<img src="./assets/orbital/icons/shopify-liquid.svg" width="36" height="36" alt="Shopify Liquid" title="Shopify Liquid">
-<br>
-<sub>Apollo.io · Apollo.io API · n8n · Zoho CRM · HubSpot · Shopify Liquid</sub>
+<img src="./assets/signal/tools/apollo-io.svg" height="30" alt="Apollo.io">
+<img src="./assets/signal/tools/apollo-io-api.svg" height="30" alt="Apollo.io API">
+<img src="./assets/signal/tools/n8n.svg" height="30" alt="n8n">
+<img src="./assets/signal/tools/zoho-crm.svg" height="30" alt="Zoho CRM">
+<img src="./assets/signal/tools/hubspot.svg" height="30" alt="HubSpot">
+<img src="./assets/signal/tools/shopify-liquid.svg" height="30" alt="Shopify Liquid">
 </p>
 
 **Meta & Integrations**
 
 <p>
-<img src="./assets/orbital/icons/meta-business-manager.svg" width="36" height="36" alt="Meta Business Manager" title="Meta Business Manager">
-<img src="./assets/orbital/icons/meta-business-suite.svg" width="36" height="36" alt="Meta Business Suite" title="Meta Business Suite">
-<img src="./assets/orbital/icons/meta-for-developers.svg" width="36" height="36" alt="Meta for Developers" title="Meta for Developers">
-<img src="./assets/orbital/icons/whatsapp-business-cloud-api.svg" width="36" height="36" alt="WhatsApp Business Cloud API" title="WhatsApp Business Cloud API">
-<img src="./assets/orbital/icons/webhooks.svg" width="36" height="36" alt="Webhooks" title="Webhooks">
-<br>
-<sub>Meta Business Manager · Meta Business Suite · Meta for Developers · WhatsApp Business Cloud API · Webhooks</sub>
+<img src="./assets/signal/tools/meta-business-manager.svg" height="30" alt="Meta Business Manager">
+<img src="./assets/signal/tools/meta-business-suite.svg" height="30" alt="Meta Business Suite">
+<img src="./assets/signal/tools/meta-for-developers.svg" height="30" alt="Meta for Developers">
+<img src="./assets/signal/tools/whatsapp-business-cloud-api.svg" height="30" alt="WhatsApp Business Cloud API">
+<img src="./assets/signal/tools/webhooks.svg" height="30" alt="Webhooks">
 </p>
 
 **Analytics & Measurement**
 
 <p>
-<img src="./assets/orbital/icons/google-analytics-4.svg" width="36" height="36" alt="Google Analytics 4" title="Google Analytics 4">
-<img src="./assets/orbital/icons/google-tag-manager.svg" width="36" height="36" alt="Google Tag Manager" title="Google Tag Manager">
-<br>
-<sub>Google Analytics 4 · Google Tag Manager</sub>
+<img src="./assets/signal/tools/google-analytics-4.svg" height="30" alt="Google Analytics 4">
+<img src="./assets/signal/tools/google-tag-manager.svg" height="30" alt="Google Tag Manager">
 </p>
 
 **Development & DevOps**
 
 <p>
-<img src="./assets/orbital/icons/git.svg" width="36" height="36" alt="Git" title="Git">
-<img src="./assets/orbital/icons/github.svg" width="36" height="36" alt="GitHub" title="GitHub">
-<img src="./assets/orbital/icons/github-actions.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions">
-<img src="./assets/orbital/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
-<img src="./assets/orbital/icons/linux.svg" width="36" height="36" alt="Linux" title="Linux">
-<img src="./assets/orbital/icons/vscode.svg" width="36" height="36" alt="Visual Studio Code" title="Visual Studio Code">
-<br>
-<sub>Git · GitHub · GitHub Actions · Docker · Linux · Visual Studio Code</sub>
+<img src="./assets/signal/tools/git.svg" height="30" alt="Git">
+<img src="./assets/signal/tools/github.svg" height="30" alt="GitHub">
+<img src="./assets/signal/tools/github-actions.svg" height="30" alt="GitHub Actions">
+<img src="./assets/signal/tools/docker.svg" height="30" alt="Docker">
+<img src="./assets/signal/tools/linux.svg" height="30" alt="Linux">
+<img src="./assets/signal/tools/vscode.svg" height="30" alt="Visual Studio Code">
 </p>
 
 ## Course Certificates
@@ -144,7 +125,4 @@ I work in **data operations and automation** while studying computer science thr
 
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="26" alt="Connect on LinkedIn"></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbital/footer-dark.svg">
-  <img src="./assets/orbital/footer-light.svg" width="100%" alt="Learn. Build. Improve.">
-</picture>
+<img src="./assets/signal/footer.svg" width="100%" alt="Learn. Build. Improve. Continuous learning. Responsible engineering.">
