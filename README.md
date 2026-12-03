@@ -57,8 +57,15 @@ I work in **data operations and automation** while studying computer science thr
 
 ## Course Certificates
 
-- **CS50's Introduction to Programming with Python** — CS50, Harvard University · 2026 · [Verify credential](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
-- **Programming for Everybody (Getting Started with Python)** — University of Michigan, via Coursera · October 2026 · [Verify credential](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
+<a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/signal/credentials/cs50p.svg" height="28" alt="CS50 at Harvard University"></a>
+
+**CS50's Introduction to Programming with Python**  
+2026 · Certificate of completion · [View certificate](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
+
+<a href="https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q"><img src="./assets/signal/credentials/py4e.svg" height="28" alt="University of Michigan"></a>
+
+**Programming for Everybody (Getting Started with Python)**  
+October 2026 · Course certificate via Coursera · [View certificate](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
 
 ## Engineering Principles
 
