@@ -23,7 +23,10 @@ I work in **data operations and automation** while studying computer science thr
 
 ## Academic Roadmap
 
-<img src="./assets/signal/roadmap.svg" width="100%" alt="Four academic learning areas">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signal/polish/roadmap-dark.svg">
+  <img src="./assets/signal/polish/roadmap-light.svg" width="100%" alt="OSSU curriculum; MIT 6.100L current focus; CS foundations and engineering goals">
+</picture>
 
 1. **[OSSU Computer Science](https://github.com/ossu/computer-science)** — Self-directed curriculum.
 2. **MIT 6.100L** — Current focus: introduction to computer science and Python.
@@ -69,19 +72,23 @@ October 2026 · Course certificate via Coursera · [View certificate](https://ww
 
 ## Engineering Principles
 
-- **Correctness & understanding:** reason before implementing; aim for accurate, verifiable results.
-- **Testing & security:** verify behavior and protect credentials, business data and personal information.
-- **Maintainability & documentation:** favor readable solutions and record decisions.
-- **Continuous learning:** strengthen fundamentals through practice.
+<img src="./assets/signal/polish/understand.svg" width="22" height="22" alt=""> **Understand First** — Reason before implementation.  
+<img src="./assets/signal/polish/correct.svg" width="22" height="22" alt=""> **Correctness** — Aim for accurate, verifiable results.  
+<img src="./assets/signal/polish/testing.svg" width="22" height="22" alt=""> **Testing** — Verify intended behavior.  
+<img src="./assets/signal/polish/security.svg" width="22" height="22" alt=""> **Security & Privacy** — Protect credentials, systems and data.  
+<img src="./assets/signal/polish/maintain.svg" width="22" height="22" alt=""> **Maintainability** — Favor simple, readable solutions.  
+<img src="./assets/signal/polish/docs.svg" width="22" height="22" alt=""> **Documentation** — Record engineering decisions.  
+<img src="./assets/signal/polish/learn.svg" width="22" height="22" alt=""> **Continuous Learning** — Strengthen fundamentals through practice.  
 
 ## Learning Roadmap
 
-- **Computer science:** mathematics, data structures, algorithms and AI foundations.
-- **Engineering:** software engineering practices, backend development and database systems.
-- **Security & communication:** cybersecurity fundamentals and technical English.
+<img src="./assets/signal/polish/cs.svg" width="22" height="22" alt=""> **Computer Science** — Mathematics, data structures, algorithms and AI foundations.  
+<img src="./assets/signal/polish/engineering.svg" width="22" height="22" alt=""> **Software Engineering** — Backend development, databases and engineering practices.  
+<img src="./assets/signal/polish/security.svg" width="22" height="22" alt=""> **Cybersecurity** — Security fundamentals and secure coding.  
+<img src="./assets/signal/polish/english.svg" width="22" height="22" alt=""> **Technical English** — Technical communication and documentation.  
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="26" alt="Connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/signal/polish/linkedin.svg" height="28" alt="Connect on LinkedIn"></a>
 
 <img src="./assets/signal/footer.svg" width="100%" alt="Learn. Build. Improve. Continuous learning. Responsible engineering.">
