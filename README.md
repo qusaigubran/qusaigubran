@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile.svg">
-  <source media="(max-width: 767px)" srcset="./assets/header-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile-graphite.svg">
+  <source media="(max-width: 767px)" srcset="./assets/header-light-mobile-graphite.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark-graphite.svg">
+  <img src="./assets/header-light-graphite.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
 </picture>
 
 ## About Me
@@ -119,8 +119,8 @@
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="36" alt="Connect on LinkedIn"></a>
 
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-mobile.svg">
-  <source media="(max-width: 767px)" srcset="./assets/footer-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img src="./assets/footer-light.svg" width="100%" alt="Learn. Build. Improve.">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-mobile-graphite.svg">
+  <source media="(max-width: 767px)" srcset="./assets/footer-light-mobile-graphite.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark-graphite.svg">
+  <img src="./assets/footer-light-graphite.svg" width="100%" alt="Learn. Build. Improve.">
 </picture>
