@@ -122,5 +122,5 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="./assets/footer-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img src="./assets/footer-light.svg" width="100%" alt="Learn, Build, Improve. Continuous learning. Responsible engineering.">
+  <img src="./assets/footer-light.svg" width="100%" alt="Learn. Build. Improve.">
 </picture>
