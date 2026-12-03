@@ -3,128 +3,134 @@
   <img src="./assets/portfolio/hero.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
 </picture>
 
+<p align="center"><a href="#01--about-me">About</a> · <a href="#02--engineering-dashboard">Engineering</a> · <a href="#03--academic-roadmap">Academic Roadmap</a> · <a href="#04--technologies--tools">Tech Stack</a> · <a href="#05--course-certificates">Certificates</a> · <a href="https://www.linkedin.com/in/qusaigubran/">LinkedIn</a></p>
+
+## 01 — About Me
+
+I work in **data operations and automation** while studying computer science through a structured, self-directed curriculum. My goal is to build strong programming foundations and grow into a software engineer who develops reliable, secure and maintainable systems.
+
+## 02 — Engineering Dashboard
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/qusaigubran/">LinkedIn</a> ·
-  <a href="#academic-journey">Academic Journey</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
-  <a href="#course-certificates">Certificates</a>
+<img src="./assets/identity/focus-0.svg" width="47%" alt="Data Operations: processing, extraction, quality and enrichment">
+<img src="./assets/identity/focus-1.svg" width="47%" alt="Automation &amp; APIs: workflow automation and integration">
+<img src="./assets/identity/focus-2.svg" width="47%" alt="Programming: Python and computational thinking">
+<img src="./assets/identity/focus-3.svg" width="47%" alt="Secure Engineering: testing, correctness and security">
 </p>
 
-## About Me
+## 03 — Academic Roadmap
 
-I work in **data operations and automation** while studying computer science through a structured, self-directed curriculum. My goal is to develop strong programming foundations and grow into a software engineer who builds reliable, secure and maintainable systems.
+<p>
+<img src="./assets/identity/road-0.svg" width="100%" alt="OSSU — self-directed Computer Science curriculum">
+<img src="./assets/identity/road-1.svg" width="100%" alt="MIT 6.100L — current focus">
+<img src="./assets/identity/road-2.svg" width="100%" alt="Mathematics and Algorithms — learning goals">
+<img src="./assets/identity/road-3.svg" width="100%" alt="Engineering and Cybersecurity — development goals">
+</p>
 
-### Engineering Focus
+**Learning resources:** [OSSU Computer Science](https://github.com/ossu/computer-science) · MIT 6.100L
 
-| Domain | Focus |
-| :--- | :--- |
-| Data & automation | Data quality, processing, workflow automation and API integrations |
-| Computer science | Python, computational thinking and core CS foundations |
-| Software engineering | Testing, correctness, security and maintainability |
-
-## Academic Journey
-
-**[Open Source Society University (OSSU)](https://github.com/ossu/computer-science)** — self-directed Computer Science curriculum
-
-- **Current focus:** MIT 6.100L — Introduction to Computer Science and Programming Using Python.
-- **Additional study:** cybersecurity fundamentals.
-
-## Tech Stack
+## 04 — Technologies & Tools
 
 *Technologies encountered through work, coursework, development projects and exploration. The collection does not imply equal depth of proficiency.*
 
 ### Programming Languages
 
 <p>
-  <img src="./assets/badges/python.svg" height="36" alt="Python">
-  <img src="./assets/badges/c.svg" height="36" alt="C">
-  <img src="./assets/badges/javascript.svg" height="36" alt="JavaScript">
-  <img src="./assets/badges/typescript.svg" height="36" alt="TypeScript">
+  <img src="./assets/identity/tools/python.svg" height="76" alt="Python">
+  <img src="./assets/identity/tools/c.svg" height="76" alt="C">
+  <img src="./assets/identity/tools/javascript.svg" height="76" alt="JavaScript">
+  <img src="./assets/identity/tools/typescript.svg" height="76" alt="TypeScript">
 </p>
 
 ### Backend & Databases
 
 <p>
-  <img src="./assets/badges/fastapi.svg" height="36" alt="FastAPI">
-  <img src="./assets/badges/sqlite.svg" height="36" alt="SQLite">
-  <img src="./assets/badges/postgresql.svg" height="36" alt="PostgreSQL">
-  <img src="./assets/badges/rest-apis.svg" height="36" alt="REST APIs">
+  <img src="./assets/identity/tools/fastapi.svg" height="76" alt="FastAPI">
+  <img src="./assets/identity/tools/sqlite.svg" height="76" alt="SQLite">
+  <img src="./assets/identity/tools/postgresql.svg" height="76" alt="PostgreSQL">
+  <img src="./assets/identity/tools/rest-apis.svg" height="76" alt="REST APIs">
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="./assets/badges/html5.svg" height="36" alt="HTML5">
-  <img src="./assets/badges/css3.svg" height="36" alt="CSS3">
-  <img src="./assets/badges/react.svg" height="36" alt="React">
-  <img src="./assets/badges/nextjs.svg" height="36" alt="Next.js">
-  <img src="./assets/badges/nodejs.svg" height="36" alt="Node.js">
+  <img src="./assets/identity/tools/html5.svg" height="76" alt="HTML5">
+  <img src="./assets/identity/tools/css3.svg" height="76" alt="CSS3">
+  <img src="./assets/identity/tools/react.svg" height="76" alt="React">
+  <img src="./assets/identity/tools/nextjs.svg" height="76" alt="Next.js">
+  <img src="./assets/identity/tools/nodejs.svg" height="76" alt="Node.js">
 </p>
 
 ### Data & Automation
 
 <p>
-  <img src="./assets/badges/apollo-io.svg" height="36" alt="Apollo.io">
-  <img src="./assets/badges/apollo-io-api.svg" height="36" alt="Apollo.io API">
-  <img src="./assets/badges/n8n.svg" height="36" alt="n8n">
-  <img src="./assets/badges/zoho-crm.svg" height="36" alt="Zoho CRM">
-  <img src="./assets/badges/hubspot.svg" height="36" alt="HubSpot">
-  <img src="./assets/badges/shopify-liquid.svg" height="36" alt="Shopify Liquid">
+  <img src="./assets/identity/tools/apollo-io.svg" height="76" alt="Apollo.io">
+  <img src="./assets/identity/tools/apollo-io-api.svg" height="76" alt="Apollo.io API">
+  <img src="./assets/identity/tools/n8n.svg" height="76" alt="n8n">
+  <img src="./assets/identity/tools/zoho-crm.svg" height="76" alt="Zoho CRM">
+  <img src="./assets/identity/tools/hubspot.svg" height="76" alt="HubSpot">
+  <img src="./assets/identity/tools/shopify-liquid.svg" height="76" alt="Shopify Liquid">
 </p>
 
 ### Meta & Integrations
 
 <p>
-  <img src="./assets/badges/meta-business-manager.svg" height="36" alt="Meta Business Manager">
-  <img src="./assets/badges/meta-business-suite.svg" height="36" alt="Meta Business Suite">
-  <img src="./assets/badges/meta-for-developers.svg" height="36" alt="Meta for Developers">
-  <img src="./assets/badges/whatsapp-business-cloud-api.svg" height="36" alt="WhatsApp Business Cloud API">
-  <img src="./assets/badges/webhooks.svg" height="36" alt="Webhooks">
+  <img src="./assets/identity/tools/meta-business-manager.svg" height="76" alt="Meta Business Manager">
+  <img src="./assets/identity/tools/meta-business-suite.svg" height="76" alt="Meta Business Suite">
+  <img src="./assets/identity/tools/meta-for-developers.svg" height="76" alt="Meta for Developers">
+  <img src="./assets/identity/tools/whatsapp-business-cloud-api.svg" height="76" alt="WhatsApp Business Cloud API">
+  <img src="./assets/identity/tools/webhooks.svg" height="76" alt="Webhooks">
 </p>
 
 ### Analytics & Measurement
 
 <p>
-  <img src="./assets/badges/google-analytics-4.svg" height="36" alt="Google Analytics 4">
-  <img src="./assets/badges/google-tag-manager.svg" height="36" alt="Google Tag Manager">
+  <img src="./assets/identity/tools/google-analytics-4.svg" height="76" alt="Google Analytics 4">
+  <img src="./assets/identity/tools/google-tag-manager.svg" height="76" alt="Google Tag Manager">
 </p>
 
 ### Development & DevOps
 
 <p>
-  <img src="./assets/badges/git.svg" height="36" alt="Git">
-  <img src="./assets/badges/github.svg" height="36" alt="GitHub">
-  <img src="./assets/badges/github-actions.svg" height="36" alt="GitHub Actions">
-  <img src="./assets/badges/docker.svg" height="36" alt="Docker">
-  <img src="./assets/badges/linux.svg" height="36" alt="Linux">
-  <img src="./assets/badges/vscode.svg" height="36" alt="Visual Studio Code">
+  <img src="./assets/identity/tools/git.svg" height="76" alt="Git">
+  <img src="./assets/identity/tools/github.svg" height="76" alt="GitHub">
+  <img src="./assets/identity/tools/github-actions.svg" height="76" alt="GitHub Actions">
+  <img src="./assets/identity/tools/docker.svg" height="76" alt="Docker">
+  <img src="./assets/identity/tools/linux.svg" height="76" alt="Linux">
+  <img src="./assets/identity/tools/vscode.svg" height="76" alt="Visual Studio Code">
 </p>
 
-## Course Certificates
 
-<a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/badges/cert-cs50p.svg" height="36" alt="CS50P · Harvard University"></a>\
-**CS50's Introduction to Programming with Python** · CS50, Harvard University · 2026 · [View certificate](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
+## 05 — Course Certificates
 
-<a href="https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q"><img src="./assets/badges/cert-py4e.svg" height="36" alt="Python for Everybody · University of Michigan"></a>\
-**Programming for Everybody (Getting Started with Python)** · University of Michigan, via Coursera · October 2026 · [View certificate](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
+<a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/identity/certificate-cs50p.svg" width="100%" alt="CS50 at Harvard University — CS50P, 2026"></a>
 
-## Engineering Principles
+**CS50's Introduction to Programming with Python** · 2026 · [Verify credential](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
 
-- **Correctness first** — accurate, verifiable results.
-- **Understand before implementing** — learn the problem and the existing process first.
-- **Test and verify** — confirm that changes work as intended.
-- **Security and privacy by default** — protect credentials, business data, and personal information.
-- **Maintainable and documented** — simple, readable solutions, with the reasoning recorded.
-- **Continuous learning** — keep strengthening the fundamentals.
+<a href="https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q"><img src="./assets/identity/certificate-py4e.svg" width="100%" alt="University of Michigan via Coursera — Programming for Everybody, October 2026"></a>
 
-## Learning Objectives
+**Programming for Everybody (Getting Started with Python)** · October 2026 · [Verify credential](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
 
-- **Computer science foundations** — mathematics for computer science · data structures and algorithms · foundations of artificial intelligence
-- **Engineering** — software engineering practices · backend development and database systems
-- **Security & communication** — cybersecurity · technical English
+## 06 — Engineering Principles
 
-## Connect
+<p align="center">
+<img src="./assets/identity/principle-0.svg" width="47%" alt="Correctness">
+<img src="./assets/identity/principle-1.svg" width="47%" alt="Understand first">
+<img src="./assets/identity/principle-2.svg" width="47%" alt="Testing">
+<img src="./assets/identity/principle-3.svg" width="47%" alt="Security">
+<img src="./assets/identity/principle-4.svg" width="47%" alt="Maintainability">
+<img src="./assets/identity/principle-5.svg" width="47%" alt="Documentation">
+<img src="./assets/identity/principle-6.svg" width="47%" alt="Continuous learning">
+</p>
+
+## 07 — Learning Roadmap
+
+- **Computer science foundations:** mathematics, data structures, algorithms and AI foundations.
+- **Engineering:** software engineering practices, backend development and database systems.
+- **Security & communication:** cybersecurity and technical English.
+
+## 08 — Connect
 
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="36" alt="Connect on LinkedIn"></a>
 
-<img src="./assets/portfolio/footer.svg" width="100%" alt="Learn. Build. Improve. Continuous learning. Responsible engineering.">
+<img src="./assets/identity/footer.svg" width="100%" alt="Learn. Build. Improve. Continuous learning. Responsible engineering.">
