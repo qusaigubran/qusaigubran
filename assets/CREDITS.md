@@ -1,0 +1,23 @@
+# Asset Credits
+
+All header, footer, and badge SVGs in this folder were composed for this profile. Third-party logos inside the badges come from the sources below. Logos and product names are trademarks of their respective owners and are used only to identify the technology; no endorsement is implied.
+
+## Logo sources
+
+| Source | Version | License | Used for |
+|---|---|---|---|
+| [Devicon](https://github.com/devicons/devicon) | v2.18.0 | MIT | Python, C, JavaScript, TypeScript, FastAPI, SQLite, PostgreSQL, HTML5, CSS3, React, Next.js, Node.js, Git, GitHub, GitHub Actions, Docker, Visual Studio Code, LinkedIn |
+| [Simple Icons](https://github.com/simple-icons/simple-icons) | v16.39.0 | CC0 1.0 | n8n, Zoho, HubSpot, Shopify, Meta, WhatsApp, Google Analytics, Google Tag Manager, Linux, Coursera |
+
+## Brand colors
+
+Badge label colors use the brand hex values published in Simple Icons v16.39.0, except: CSS3 `#1572B6` (CSS3 shield), Visual Studio Code `#007ACC`, LinkedIn `#0A66C2`, Harvard crimson `#A51C30`, MIT red `#A31F34`, University of Michigan blue `#00274C`.
+
+## Documented fallbacks
+
+| Item | Fallback | Reason |
+|---|---|---|
+| Apollo.io, Apollo.io API | Neutral radar icon, slate `#334155` | No openly licensed official logo available in maintained icon sets |
+| REST APIs, Webhooks | Neutral technical icons, slate `#334155` | Generic concepts, not brands |
+| OSSU, MIT 6.100L, CS50P | Neutral cap, book, and award icons with institution colors | Institutional logos are not available under an open license |
+| Linux | Simple Icons Tux in black | The full-color Devicon Tux is too large for a badge |

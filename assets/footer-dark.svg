@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" aria-hidden="true">
-  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.45">
-    <path d="M 56 30 H 380 L 395 18 H 505 L 520 30 H 844"/>
-  </g>
-  <g fill="#38BDF8" fill-opacity="0.45">
-    <circle cx="56" cy="30" r="3.5"/>
-    <circle cx="450" cy="18" r="3.5"/>
-    <circle cx="844" cy="30" r="3.5"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-labelledby="t">
+  <title id="t">Learn, Build, Improve. Continuous learning. Responsible engineering.</title>
+  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1E293B"/></pattern><clipPath id="c"><rect width="1000" height="110" rx="14"/></clipPath></defs>
+  <g clip-path="url(#c)"><rect width="1000" height="110" fill="#020617"/><rect width="1000" height="110" fill="url(#dots)"/></g>
+  <rect x="0.5" y="0.5" width="999" height="109" rx="14" fill="none" stroke="#1E293B"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.55"><path d="M 24 55.0 H 270 l 14 -12"/><path d="M 976 55.0 H 730 l -14 -12"/></g>
+  <g fill="#38BDF8" fill-opacity="0.55"><circle cx="24" cy="55.0" r="3"/><circle cx="976" cy="55.0" r="3"/></g>
+  <text x="500.0" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#F8FAFC">Learn <tspan fill="#38BDF8">·</tspan> Build <tspan fill="#38BDF8">·</tspan> Improve</text>
+  <text x="500.0" y="85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Continuous learning. Responsible engineering.</text>
 </svg>

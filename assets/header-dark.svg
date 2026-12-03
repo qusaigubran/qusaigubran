@@ -1,35 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
-  <title id="title">Qusai Gubran</title>
-  <desc id="desc">Computer Science Student. Data Operations and Automation.</desc>
-  <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#0F172A" stroke-width="1"/>
-    </pattern>
-    <clipPath id="frame"><rect x="0.5" y="0.5" width="899" height="319" rx="16"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="900" height="320" fill="#020617"/>
-    <rect width="900" height="320" fill="url(#grid)"/>
-    <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.45">
-    <path d="M 900 70 H 820 V 110 H 760"/>
-    <path d="M 900 130 H 840 V 170 H 790 V 200"/>
-    <path d="M 900 230 H 850 V 260 H 780"/>
-    <path d="M 820 110 V 40 H 740"/>
-    </g>
-    <g fill="#38BDF8" fill-opacity="0.45">
-    <circle cx="760" cy="110" r="4"/>
-    <circle cx="790" cy="200" r="4"/>
-    <circle cx="780" cy="260" r="4"/>
-    <circle cx="740" cy="40" r="4"/>
-    <circle cx="820" cy="70" r="4"/>
-    <circle cx="840" cy="130" r="4"/>
-    <circle cx="850" cy="230" r="4"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+  <title id="t">Qusai Gubran</title>
+  <desc id="d">Computer Science Student. Data Operations and Automation. Aspiring Software Engineer.</desc>
+  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1E293B"/></pattern><clipPath id="c"><rect width="1000" height="300" rx="16"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="300" fill="#020617"/>
+    <rect width="1000" height="300" fill="url(#dots)"/>
   </g>
-  <rect x="0.5" y="0.5" width="899" height="319" rx="16" fill="none" stroke="#0F172A"/>
-  <text x="56" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#38BDF8">qusaigubran</text>
-  <text x="56" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">Qusai Gubran</text>
-  <rect x="56" y="166" width="64" height="5" rx="2.5" fill="#38BDF8"/>
-  <text x="56" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="500" fill="#94A3B8">Computer Science Student</text>
-  <text x="56" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="500" fill="#94A3B8">Data Operations &amp; Automation</text>
+  <rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="none" stroke="#1E293B"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"><path d="M 24 44 V 24 H 44"/><path d="M 976 256 V 276 H 956"/></g>
+  <text x="56" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#38BDF8">~/qusaigubran</text>
+  <text x="54" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Qusai Gubran</text>
+  <rect x="56" y="152" width="56" height="4" rx="2" fill="#38BDF8"/>
+  <rect x="56" y="176" width="8" height="8" rx="2" fill="#38BDF8"/><text x="76" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#94A3B8">Computer Science Student</text><rect x="56" y="210" width="8" height="8" rx="2" fill="#38BDF8"/><text x="76" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#94A3B8">Data Operations &amp; Automation</text><rect x="56" y="244" width="8" height="8" rx="2" fill="#38BDF8"/><text x="76" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#94A3B8">Aspiring Software Engineer</text>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.55"><path d="M 470 214 H 506 V 150 H 556"/><path d="M 488 266 H 530 V 236 H 556"/></g><g fill="#38BDF8" fill-opacity="0.55"><circle cx="470" cy="214" r="3.5"/><circle cx="488" cy="266" r="3.5"/><circle cx="506" cy="150" r="2.5"/><circle cx="530" cy="236" r="2.5"/></g>
+  <rect x="556" y="52" width="404" height="204" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <path d="M 556 64 a 12 12 0 0 1 12 -12 h 380 a 12 12 0 0 1 12 12 v 22 h -404 z" fill="#0B1324"/>
+  <line x1="556" y1="86" x2="960" y2="86" stroke="#1E293B"/>
+  <circle cx="574" cy="69" r="5" fill="#F87171"/><circle cx="590" cy="69" r="5" fill="#FBBF24"/><circle cx="606" cy="69" r="5" fill="#34D399"/>
+  <text x="758.0" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#94A3B8">profile.py</text>
+  <text x="574" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">1</text><text x="598" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan fill="#38BDF8">class</tspan><tspan fill="#F8FAFC"> Engineer:</tspan></text><text x="574" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">2</text><text x="598" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan fill="#F8FAFC">    focus = [</tspan><tspan fill="#7DD3FC">&quot;data&quot;</tspan><tspan fill="#F8FAFC">, </tspan><tspan fill="#7DD3FC">&quot;automation&quot;</tspan><tspan fill="#F8FAFC">]</tspan></text><text x="574" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">3</text><text x="598" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan fill="#F8FAFC">    studying = [</tspan><tspan fill="#7DD3FC">&quot;OSSU&quot;</tspan><tspan fill="#F8FAFC">, </tspan><tspan fill="#7DD3FC">&quot;MIT 6.100L&quot;</tspan><tspan fill="#F8FAFC">]</tspan></text><text x="574" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">4</text><text x="574" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">5</text><text x="598" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan fill="#38BDF8">    def</tspan><tspan fill="#F8FAFC"> grow(self):</tspan></text><text x="574" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">6</text><text x="598" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan fill="#38BDF8">        return</tspan><tspan fill="#7DD3FC"> &quot;learn, build, improve&quot;</tspan></text>
 </svg>
