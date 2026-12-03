@@ -1,234 +1,67 @@
-<div align="center" id="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation">
+</picture>
 
-<img width="100%" src="./assets/header.svg" alt="Qusai Gubran — Computer Science Student · Automation & Data Extraction" />
+## About Me
 
-<br />
+I'm a Computer Science student following a structured, self-directed curriculum, and I work in data operations and automation: connecting APIs, moving data between systems, and reducing repetitive manual work. My current focus is building strong foundations, with the long-term goal of becoming a software engineer.
 
-<a href="mailto:qusai.m.gubran@gmail.com"><img src="https://img.shields.io/badge/Email-qusai.m.gubran@gmail.com-1E1B4B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/qusaigubran/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Saudi_Arabia-1E1B4B?style=for-the-badge&logo=googlemaps&logoColor=8B7CF6" alt="Based in Saudi Arabia" />
+## Academic Journey
 
-</div>
+- **Open Source Society University (OSSU) — Computer Science**\
+  A structured, self-directed curriculum built from university course materials.
+- **Current focus: MIT 6.100L**\
+  Introduction to Computer Science and Programming Using Python.
+- **Alongside OSSU**\
+  Self-study in cybersecurity fundamentals.
 
-<br />
+## Programming Foundations
 
-## 👋 About Me
+Learned through coursework and ongoing study:\
+Python · programming fundamentals · object-oriented programming · unit testing with pytest · regular expressions
 
-**Computer Science Student · Automation & Data Extraction**
+## Professional Skills
 
-I build **API-driven engines** that extract, enrich, and manage business data — and I automate the workflows around them. Alongside work, I'm building strong CS foundations through structured self-study.
+Used in data operations and automation work:
 
-- ⚙️ Building **data extraction engines** and **automation workflows** with Python and APIs
-- 🎓 Following the **OSSU Computer Science** curriculum and **MIT 6.100L**
-- 🛡️ Studying **Cybersecurity** in parallel
-- 🌍 Working in **Arabic & English**
+- **Data:** operations, processing, quality checks, extraction, and enrichment
+- **Automation & integration:** workflow automation, REST APIs, API integration, webhooks
+- **Business platforms:** WhatsApp Business API, Meta Business Manager, Meta Business Suite, Zoho CRM, Apollo.io
+- **Analytics:** Google Analytics 4, Google Tag Manager
 
-<br />
+## Development Tools & Technologies
 
-## 💼 Experience
+Part of my working toolkit, which I continue to develop:\
+Git · GitHub · SQLite · FastAPI · Docker · GitHub Actions
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle">🏢</td>
-<td valign="top">
+## Course Certificates
 
-**Automation & Data Extraction** · [PTP Technological Solutions](https://ptp.sa/)  
-Saudi Arabia
+- **CS50's Introduction to Programming with Python**\
+  CS50, Harvard University · 2026 · [View certificate](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
+- **Programming for Everybody (Getting Started with Python)**\
+  University of Michigan, via Coursera · October 2026 · [View certificate](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
 
-- Build **API engines** that extract business data from external platforms
-- Store, enrich, and **manage data** for prospecting and operations
-- Automate repetitive **business workflows** to reduce manual work
+## Engineering Principles
 
-</td>
-</tr>
-</table>
+- **Correctness first** — accurate, verifiable results.
+- **Understand before implementing** — learn the problem and the existing process first.
+- **Test and verify** — confirm that changes work as intended.
+- **Security and privacy by default** — protect credentials, business data, and personal information.
+- **Maintainable and documented** — simple, readable solutions, with the reasoning recorded.
+- **Continuous learning** — keep strengthening the fundamentals.
 
-<br />
+## Learning Objectives
 
-## 🚀 Featured Projects
+Mathematics for computer science · data structures and algorithms · software engineering practices · backend development and database systems · cybersecurity · foundations of artificial intelligence · technical English
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-
-### 🔎 Apollo Supplier Research Engine
-Python CLI that finds industrial spare-parts suppliers in Saudi Arabia through the official Apollo.io API, then stores, enriches, and exports the results.
-
-- **Credit-aware search** — dry runs, credit caps, and resumable pagination
-- **SQLite storage** with migrations and run logs
-- **Enrichment** — company websites, people lookup, scope classification and prioritization
-- **Export** to Excel and CSV, with offline unit tests
-
-`Python` `REST API` `SQLite` `Data Enrichment` `CLI` `Testing`
-
-[**Repository ↗**](https://github.com/qusaigubran/Apollo_api)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐍 Python Task API
-Tested REST API for managing tasks — full CRUD, SQLite persistence, documented Swagger UI, CI on every push, and Docker support.
-
-`Python` `FastAPI` `SQLite` `Pytest` `GitHub Actions` `Docker`
-
-[**Repository ↗**](https://github.com/qusaigubran/python-task-api)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛍️ PEONISA
-Premium bilingual Shopify storefront for an Arabic/English abaya brand — refined UX, reliable commerce flows, RTL, accessibility, and performance.
-
-`Shopify Liquid` `Responsive UI` `RTL` `i18n`
-
-[**Live site ↗**](https://peonisa.com/)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💻 Personal Portfolio
-Personal frontend project focused on reusable UI components, responsive design, and a clean Git workflow.
-
-`Frontend` `Responsive Design` `Git`
+## Connect
 
-</td>
-</tr>
-</table>
+[LinkedIn](https://www.linkedin.com/in/qusaigubran/)
 
-<br />
-
-## 🛠️ Tech Stack
-
-<table>
-<tr>
-<td align="center" width="150"><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-1E1B4B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-<img src="https://img.shields.io/badge/C-1E1B4B?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
-<img src="https://img.shields.io/badge/JavaScript-1E1B4B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-1E1B4B?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Backend & Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/FastAPI-1E1B4B?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-<img src="https://img.shields.io/badge/SQLite-1E1B4B?style=for-the-badge&logo=sqlite&logoColor=4FA3D1" alt="SQLite" />
-<img src="https://img.shields.io/badge/PostgreSQL-1E1B4B?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/REST_APIs-1E1B4B?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539" alt="REST APIs" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Data & Prospecting</b></td>
-<td>
-<img src="https://img.shields.io/badge/Apollo.io-1E1B4B?style=for-the-badge" alt="Apollo.io" />
-<img src="https://img.shields.io/badge/Apollo.io_API-1E1B4B?style=for-the-badge" alt="Apollo.io API" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Meta Platforms</b></td>
-<td>
-<img src="https://img.shields.io/badge/Meta_Business_Manager_%C2%B7_Admin_%26_Verification-1E1B4B?style=for-the-badge&logo=meta&logoColor=0467DF" alt="Meta Business Manager · Admin & Verification" />
-<img src="https://img.shields.io/badge/Meta_for_Developers-1E1B4B?style=for-the-badge&logo=meta&logoColor=0467DF" alt="Meta for Developers" />
-<img src="https://img.shields.io/badge/WhatsApp_Business_Cloud_API-1E1B4B?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp Business Cloud API" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Automation & Commerce</b></td>
-<td>
-<img src="https://img.shields.io/badge/n8n-1E1B4B?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
-<img src="https://img.shields.io/badge/HubSpot-1E1B4B?style=for-the-badge&logo=hubspot&logoColor=FF7A59" alt="HubSpot" />
-<img src="https://img.shields.io/badge/Shopify_Liquid-1E1B4B?style=for-the-badge&logo=shopify&logoColor=7AB55C" alt="Shopify Liquid" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/HTML5-1E1B4B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1E1B4B?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
-<img src="https://img.shields.io/badge/React-1E1B4B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-1E1B4B?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-</td>
-</tr>
-<tr>
-<td align="center" width="150"><b>Tools & DevOps</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-1E1B4B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub_Actions-1E1B4B?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Docker-1E1B4B?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-<img src="https://img.shields.io/badge/Linux-1E1B4B?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-<img src="https://img.shields.io/badge/VS_Code-1E1B4B?style=for-the-badge&logo=vscodium&logoColor=2F80ED" alt="VS Code" />
-</td>
-</tr>
-</table>
-
-<br />
-
-## 🏅 Certifications
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/Harvard_University-1E1B4B?style=for-the-badge&logo=harvard&logoColor=A51C30" alt="Harvard University" />
-
-**CS50's Introduction to Programming with Python**  
-Harvard University · CS50P · Issued Jun 2026
-
-`Python` `OOP` `Unit Testing` `pytest` `Regular Expressions` `File I/O`
-
-[**View credential ↗**](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/University_of_Michigan-1E1B4B?style=for-the-badge&logo=coursera&logoColor=0056D2" alt="University of Michigan · Coursera" />
-
-**Programming for Everybody (Getting Started with Python)**  
-University of Michigan · Coursera · Issued Oct 2026
-
-`Python` `Programming Fundamentals` `Problem Solving`
-
-[**View credential ↗**](https://www.coursera.org/account/accomplishments/records/LM5BX10I1H5Q)
-
-</td>
-</tr>
-</table>
-
-<br />
-
-## 🧭 Learning Roadmap
-
-| Track | Focus | Status |
-| :--- | :--- | :---: |
-| 🎓 **OSSU Computer Science** | Full self-taught CS curriculum — programming, math, systems, theory | 🟢 In progress |
-| 🐍 **MIT 6.100L** | Introduction to CS and Programming using Python | 🟢 In progress |
-| 🛡️ **Cybersecurity Specialization** | Google Cybersecurity Certificate · University of Helsinki Cyber Security MOOC | 🟢 In progress |
-| 🧮 **Algorithms & Backend Systems** | Data structures, algorithms, APIs, databases | 🟢 Ongoing |
-
-<br />
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img width="60%" src="https://streak-stats.demolab.com?user=qusaigubran&background=0B0F1A&border=1E1B4B&stroke=5046E5&ring=8B7CF6&fire=5046E5&currStreakNum=F5F7FF&sideNums=F5F7FF&currStreakLabel=8B7CF6&sideLabels=C7C1FF&dates=C7C1FF&border_radius=14" alt="GitHub streak" />
-
-</div>
-
-<br />
-
-<div align="center">
-
-<a href="#top"><img src="https://img.shields.io/badge/Back_to_Top-↑-1E1B4B?style=flat-square" alt="Back to top" /></a>
-<a href="mailto:qusai.m.gubran@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-1E1B4B?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-
-<br /><br />
-
-<img width="100%" src="./assets/footer.svg" alt="Qusai Gubran GitHub Profile Footer" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="">
+</picture>
