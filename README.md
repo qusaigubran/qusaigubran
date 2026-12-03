@@ -1,9 +1,7 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="./assets/signal/hero-mobile.svg">
-  <img src="./assets/signal/hero.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
+  <source media="(max-width: 767px)" srcset="./assets/signal/hero-refined-mobile.svg">
+  <img src="./assets/signal/hero-refined.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
 </picture>
-
-<p align="center"><a href="#about-me">About</a> · <a href="#engineering-dashboard">Engineering</a> · <a href="#academic-roadmap">Academic</a> · <a href="#technologies--tools">Tech Stack</a> · <a href="#course-certificates">Certificates</a> · <a href="https://www.linkedin.com/in/qusaigubran/">LinkedIn</a></p>
 
 ## About Me
 
@@ -39,68 +37,68 @@ I work in **data operations and automation** while studying computer science thr
 **Programming Languages**
 
 <p>
-<img src="./assets/signal/tools/python.svg" height="30" alt="Python">
-<img src="./assets/signal/tools/c.svg" height="30" alt="C">
-<img src="./assets/signal/tools/javascript.svg" height="30" alt="JavaScript">
-<img src="./assets/signal/tools/typescript.svg" height="30" alt="TypeScript">
+<img src="./assets/signal/tools/python.svg" height="32" alt="Python">
+<img src="./assets/signal/tools/c.svg" height="32" alt="C">
+<img src="./assets/signal/tools/javascript.svg" height="32" alt="JavaScript">
+<img src="./assets/signal/tools/typescript.svg" height="32" alt="TypeScript">
 </p>
 
 **Backend & Databases**
 
 <p>
-<img src="./assets/signal/tools/fastapi.svg" height="30" alt="FastAPI">
-<img src="./assets/signal/tools/sqlite.svg" height="30" alt="SQLite">
-<img src="./assets/signal/tools/postgresql.svg" height="30" alt="PostgreSQL">
-<img src="./assets/signal/tools/rest-apis.svg" height="30" alt="REST APIs">
+<img src="./assets/signal/tools/fastapi.svg" height="32" alt="FastAPI">
+<img src="./assets/signal/tools/sqlite.svg" height="32" alt="SQLite">
+<img src="./assets/signal/tools/postgresql.svg" height="32" alt="PostgreSQL">
+<img src="./assets/signal/tools/rest-apis.svg" height="32" alt="REST APIs">
 </p>
 
 **Frontend Development**
 
 <p>
-<img src="./assets/signal/tools/html5.svg" height="30" alt="HTML5">
-<img src="./assets/signal/tools/css3.svg" height="30" alt="CSS3">
-<img src="./assets/signal/tools/react.svg" height="30" alt="React">
-<img src="./assets/signal/tools/nextjs.svg" height="30" alt="Next.js">
-<img src="./assets/signal/tools/nodejs.svg" height="30" alt="Node.js">
+<img src="./assets/signal/tools/html5.svg" height="32" alt="HTML5">
+<img src="./assets/signal/tools/css3.svg" height="32" alt="CSS3">
+<img src="./assets/signal/tools/react.svg" height="32" alt="React">
+<img src="./assets/signal/tools/nextjs.svg" height="32" alt="Next.js">
+<img src="./assets/signal/tools/nodejs.svg" height="32" alt="Node.js">
 </p>
 
 **Data & Automation**
 
 <p>
-<img src="./assets/signal/tools/apollo-io.svg" height="30" alt="Apollo.io">
-<img src="./assets/signal/tools/apollo-io-api.svg" height="30" alt="Apollo.io API">
-<img src="./assets/signal/tools/n8n.svg" height="30" alt="n8n">
-<img src="./assets/signal/tools/zoho-crm.svg" height="30" alt="Zoho CRM">
-<img src="./assets/signal/tools/hubspot.svg" height="30" alt="HubSpot">
-<img src="./assets/signal/tools/shopify-liquid.svg" height="30" alt="Shopify Liquid">
+<img src="./assets/signal/tools/apollo-io.svg" height="32" alt="Apollo.io">
+<img src="./assets/signal/tools/apollo-io-api.svg" height="32" alt="Apollo.io API">
+<img src="./assets/signal/tools/n8n.svg" height="32" alt="n8n">
+<img src="./assets/signal/tools/zoho-crm.svg" height="32" alt="Zoho CRM">
+<img src="./assets/signal/tools/hubspot.svg" height="32" alt="HubSpot">
+<img src="./assets/signal/tools/shopify-liquid.svg" height="32" alt="Shopify Liquid">
 </p>
 
 **Meta & Integrations**
 
 <p>
-<img src="./assets/signal/tools/meta-business-manager.svg" height="30" alt="Meta Business Manager">
-<img src="./assets/signal/tools/meta-business-suite.svg" height="30" alt="Meta Business Suite">
-<img src="./assets/signal/tools/meta-for-developers.svg" height="30" alt="Meta for Developers">
-<img src="./assets/signal/tools/whatsapp-business-cloud-api.svg" height="30" alt="WhatsApp Business Cloud API">
-<img src="./assets/signal/tools/webhooks.svg" height="30" alt="Webhooks">
+<img src="./assets/signal/tools/meta-business-manager.svg" height="32" alt="Meta Business Manager">
+<img src="./assets/signal/tools/meta-business-suite.svg" height="32" alt="Meta Business Suite">
+<img src="./assets/signal/tools/meta-for-developers.svg" height="32" alt="Meta for Developers">
+<img src="./assets/signal/tools/whatsapp-business-cloud-api.svg" height="32" alt="WhatsApp Business Cloud API">
+<img src="./assets/signal/tools/webhooks.svg" height="32" alt="Webhooks">
 </p>
 
 **Analytics & Measurement**
 
 <p>
-<img src="./assets/signal/tools/google-analytics-4.svg" height="30" alt="Google Analytics 4">
-<img src="./assets/signal/tools/google-tag-manager.svg" height="30" alt="Google Tag Manager">
+<img src="./assets/signal/tools/google-analytics-4.svg" height="32" alt="Google Analytics 4">
+<img src="./assets/signal/tools/google-tag-manager.svg" height="32" alt="Google Tag Manager">
 </p>
 
 **Development & DevOps**
 
 <p>
-<img src="./assets/signal/tools/git.svg" height="30" alt="Git">
-<img src="./assets/signal/tools/github.svg" height="30" alt="GitHub">
-<img src="./assets/signal/tools/github-actions.svg" height="30" alt="GitHub Actions">
-<img src="./assets/signal/tools/docker.svg" height="30" alt="Docker">
-<img src="./assets/signal/tools/linux.svg" height="30" alt="Linux">
-<img src="./assets/signal/tools/vscode.svg" height="30" alt="Visual Studio Code">
+<img src="./assets/signal/tools/git.svg" height="32" alt="Git">
+<img src="./assets/signal/tools/github.svg" height="32" alt="GitHub">
+<img src="./assets/signal/tools/github-actions.svg" height="32" alt="GitHub Actions">
+<img src="./assets/signal/tools/docker.svg" height="32" alt="Docker">
+<img src="./assets/signal/tools/linux.svg" height="32" alt="Linux">
+<img src="./assets/signal/tools/vscode.svg" height="32" alt="Visual Studio Code">
 </p>
 
 ## Course Certificates
