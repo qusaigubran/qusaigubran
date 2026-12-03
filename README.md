@@ -1,37 +1,40 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile-graphite.svg">
-  <source media="(max-width: 767px)" srcset="./assets/header-light-mobile-graphite.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark-graphite.svg">
-  <img src="./assets/header-light-graphite.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
+  <source media="(max-width: 767px)" srcset="./assets/portfolio/hero-mobile.svg">
+  <img src="./assets/portfolio/hero.svg" width="100%" alt="Qusai Gubran — Computer Science Student, Data Operations and Automation, Aspiring Software Engineer">
 </picture>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/qusaigubran/">LinkedIn</a> ·
+  <a href="#academic-journey">Academic Journey</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#course-certificates">Certificates</a>
+</p>
 
 ## About Me
 
-**I work in data operations and automation, and I study computer science through a structured, self-directed curriculum.**
+I work in **data operations and automation** while studying computer science through a structured, self-directed curriculum. My goal is to develop strong programming foundations and grow into a software engineer who builds reliable, secure and maintainable systems.
 
-- **Data operations & automation** — connecting APIs, moving data between systems, and reducing repetitive manual work.
-- **Computer science** — building strong foundations in programming and core CS.
-- **Direction** — growing toward software engineering.
+### Engineering Focus
+
+| Domain | Focus |
+| :--- | :--- |
+| Data & automation | Data quality, processing, workflow automation and API integrations |
+| Computer science | Python, computational thinking and core CS foundations |
+| Software engineering | Testing, correctness, security and maintainability |
 
 ## Academic Journey
 
-<p>
-  <img src="./assets/badges/ossu.svg" height="36" alt="OSSU · Computer Science">
-  <img src="./assets/badges/mit-6100l.svg" height="36" alt="MIT 6.100L">
-</p>
+**[Open Source Society University (OSSU)](https://github.com/ossu/computer-science)** — self-directed Computer Science curriculum
 
-- **Open Source Society University (OSSU) — Computer Science**\
-  A structured, self-directed curriculum built from university course materials.
-- **Current focus: MIT 6.100L**\
-  Introduction to Computer Science and Programming Using Python.
-- **Alongside OSSU**\
-  Self-study in cybersecurity fundamentals.
+- **Current focus:** MIT 6.100L — Introduction to Computer Science and Programming Using Python.
+- **Additional study:** cybersecurity fundamentals.
 
 ## Tech Stack
 
-*Tools I use at work, have studied in coursework, have used in development projects, or am currently exploring. Inclusion does not imply equal depth of experience.*
+*Technologies encountered through work, coursework, development projects and exploration. The collection does not imply equal depth of proficiency.*
 
-**Programming Languages**
+### Programming Languages
+
 <p>
   <img src="./assets/badges/python.svg" height="36" alt="Python">
   <img src="./assets/badges/c.svg" height="36" alt="C">
@@ -39,7 +42,8 @@
   <img src="./assets/badges/typescript.svg" height="36" alt="TypeScript">
 </p>
 
-**Backend & Databases**
+### Backend & Databases
+
 <p>
   <img src="./assets/badges/fastapi.svg" height="36" alt="FastAPI">
   <img src="./assets/badges/sqlite.svg" height="36" alt="SQLite">
@@ -47,7 +51,8 @@
   <img src="./assets/badges/rest-apis.svg" height="36" alt="REST APIs">
 </p>
 
-**Frontend Development**
+### Frontend Development
+
 <p>
   <img src="./assets/badges/html5.svg" height="36" alt="HTML5">
   <img src="./assets/badges/css3.svg" height="36" alt="CSS3">
@@ -56,7 +61,8 @@
   <img src="./assets/badges/nodejs.svg" height="36" alt="Node.js">
 </p>
 
-**Data & Automation**
+### Data & Automation
+
 <p>
   <img src="./assets/badges/apollo-io.svg" height="36" alt="Apollo.io">
   <img src="./assets/badges/apollo-io-api.svg" height="36" alt="Apollo.io API">
@@ -66,7 +72,8 @@
   <img src="./assets/badges/shopify-liquid.svg" height="36" alt="Shopify Liquid">
 </p>
 
-**Meta & Integrations**
+### Meta & Integrations
+
 <p>
   <img src="./assets/badges/meta-business-manager.svg" height="36" alt="Meta Business Manager">
   <img src="./assets/badges/meta-business-suite.svg" height="36" alt="Meta Business Suite">
@@ -75,13 +82,15 @@
   <img src="./assets/badges/webhooks.svg" height="36" alt="Webhooks">
 </p>
 
-**Analytics & Measurement**
+### Analytics & Measurement
+
 <p>
   <img src="./assets/badges/google-analytics-4.svg" height="36" alt="Google Analytics 4">
   <img src="./assets/badges/google-tag-manager.svg" height="36" alt="Google Tag Manager">
 </p>
 
-**Development & DevOps**
+### Development & DevOps
+
 <p>
   <img src="./assets/badges/git.svg" height="36" alt="Git">
   <img src="./assets/badges/github.svg" height="36" alt="GitHub">
@@ -118,9 +127,4 @@
 
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="36" alt="Connect on LinkedIn"></a>
 
-<picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-mobile-graphite.svg">
-  <source media="(max-width: 767px)" srcset="./assets/footer-light-mobile-graphite.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark-graphite.svg">
-  <img src="./assets/footer-light-graphite.svg" width="100%" alt="Learn. Build. Improve.">
-</picture>
+<img src="./assets/portfolio/footer.svg" width="100%" alt="Learn. Build. Improve. Continuous learning. Responsible engineering.">
