@@ -16,8 +16,8 @@
 ## Academic Journey
 
 <p>
-  <img src="./assets/badges/ossu.svg" height="28" alt="OSSU · Computer Science">
-  <img src="./assets/badges/mit-6100l.svg" height="28" alt="MIT 6.100L">
+  <img src="./assets/badges/ossu.svg" height="38" alt="OSSU · Computer Science">
+  <img src="./assets/badges/mit-6100l.svg" height="38" alt="MIT 6.100L">
 </p>
 
 - **Open Source Society University (OSSU) — Computer Science**\
@@ -34,76 +34,76 @@
 ### Programming Languages
 
 <p>
-  <img src="./assets/badges/python.svg" height="28" alt="Python">
-  <img src="./assets/badges/c.svg" height="28" alt="C">
-  <img src="./assets/badges/javascript.svg" height="28" alt="JavaScript">
-  <img src="./assets/badges/typescript.svg" height="28" alt="TypeScript">
+  <img src="./assets/badges/python.svg" height="38" alt="Python">
+  <img src="./assets/badges/c.svg" height="38" alt="C">
+  <img src="./assets/badges/javascript.svg" height="38" alt="JavaScript">
+  <img src="./assets/badges/typescript.svg" height="38" alt="TypeScript">
 </p>
 
 ### Backend & Databases
 
 <p>
-  <img src="./assets/badges/fastapi.svg" height="28" alt="FastAPI">
-  <img src="./assets/badges/sqlite.svg" height="28" alt="SQLite">
-  <img src="./assets/badges/postgresql.svg" height="28" alt="PostgreSQL">
-  <img src="./assets/badges/rest-apis.svg" height="28" alt="REST APIs">
+  <img src="./assets/badges/fastapi.svg" height="38" alt="FastAPI">
+  <img src="./assets/badges/sqlite.svg" height="38" alt="SQLite">
+  <img src="./assets/badges/postgresql.svg" height="38" alt="PostgreSQL">
+  <img src="./assets/badges/rest-apis.svg" height="38" alt="REST APIs">
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="./assets/badges/html5.svg" height="28" alt="HTML5">
-  <img src="./assets/badges/css3.svg" height="28" alt="CSS3">
-  <img src="./assets/badges/react.svg" height="28" alt="React">
-  <img src="./assets/badges/nextjs.svg" height="28" alt="Next.js">
-  <img src="./assets/badges/nodejs.svg" height="28" alt="Node.js">
+  <img src="./assets/badges/html5.svg" height="38" alt="HTML5">
+  <img src="./assets/badges/css3.svg" height="38" alt="CSS3">
+  <img src="./assets/badges/react.svg" height="38" alt="React">
+  <img src="./assets/badges/nextjs.svg" height="38" alt="Next.js">
+  <img src="./assets/badges/nodejs.svg" height="38" alt="Node.js">
 </p>
 
 ### Data & Automation
 
 <p>
-  <img src="./assets/badges/apollo-io.svg" height="28" alt="Apollo.io">
-  <img src="./assets/badges/apollo-io-api.svg" height="28" alt="Apollo.io API">
-  <img src="./assets/badges/n8n.svg" height="28" alt="n8n">
-  <img src="./assets/badges/zoho-crm.svg" height="28" alt="Zoho CRM">
-  <img src="./assets/badges/hubspot.svg" height="28" alt="HubSpot">
-  <img src="./assets/badges/shopify-liquid.svg" height="28" alt="Shopify Liquid">
+  <img src="./assets/badges/apollo-io.svg" height="38" alt="Apollo.io">
+  <img src="./assets/badges/apollo-io-api.svg" height="38" alt="Apollo.io API">
+  <img src="./assets/badges/n8n.svg" height="38" alt="n8n">
+  <img src="./assets/badges/zoho-crm.svg" height="38" alt="Zoho CRM">
+  <img src="./assets/badges/hubspot.svg" height="38" alt="HubSpot">
+  <img src="./assets/badges/shopify-liquid.svg" height="38" alt="Shopify Liquid">
 </p>
 
 ### Meta & Integrations
 
 <p>
-  <img src="./assets/badges/meta-business-manager.svg" height="28" alt="Meta Business Manager">
-  <img src="./assets/badges/meta-business-suite.svg" height="28" alt="Meta Business Suite">
-  <img src="./assets/badges/meta-for-developers.svg" height="28" alt="Meta for Developers">
-  <img src="./assets/badges/whatsapp-business-cloud-api.svg" height="28" alt="WhatsApp Business Cloud API">
-  <img src="./assets/badges/webhooks.svg" height="28" alt="Webhooks">
+  <img src="./assets/badges/meta-business-manager.svg" height="38" alt="Meta Business Manager">
+  <img src="./assets/badges/meta-business-suite.svg" height="38" alt="Meta Business Suite">
+  <img src="./assets/badges/meta-for-developers.svg" height="38" alt="Meta for Developers">
+  <img src="./assets/badges/whatsapp-business-cloud-api.svg" height="38" alt="WhatsApp Business Cloud API">
+  <img src="./assets/badges/webhooks.svg" height="38" alt="Webhooks">
 </p>
 
 ### Analytics & Measurement
 
 <p>
-  <img src="./assets/badges/google-analytics-4.svg" height="28" alt="Google Analytics 4">
-  <img src="./assets/badges/google-tag-manager.svg" height="28" alt="Google Tag Manager">
+  <img src="./assets/badges/google-analytics-4.svg" height="38" alt="Google Analytics 4">
+  <img src="./assets/badges/google-tag-manager.svg" height="38" alt="Google Tag Manager">
 </p>
 
 ### Development & DevOps
 
 <p>
-  <img src="./assets/badges/git.svg" height="28" alt="Git">
-  <img src="./assets/badges/github.svg" height="28" alt="GitHub">
-  <img src="./assets/badges/github-actions.svg" height="28" alt="GitHub Actions">
-  <img src="./assets/badges/docker.svg" height="28" alt="Docker">
-  <img src="./assets/badges/linux.svg" height="28" alt="Linux">
-  <img src="./assets/badges/vscode.svg" height="28" alt="Visual Studio Code">
+  <img src="./assets/badges/git.svg" height="38" alt="Git">
+  <img src="./assets/badges/github.svg" height="38" alt="GitHub">
+  <img src="./assets/badges/github-actions.svg" height="38" alt="GitHub Actions">
+  <img src="./assets/badges/docker.svg" height="38" alt="Docker">
+  <img src="./assets/badges/linux.svg" height="38" alt="Linux">
+  <img src="./assets/badges/vscode.svg" height="38" alt="Visual Studio Code">
 </p>
 
 ## Course Certificates
 
-<a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/badges/cert-cs50p.svg" height="28" alt="CS50P · Harvard University"></a>\
+<a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/badges/cert-cs50p.svg" height="38" alt="CS50P · Harvard University"></a>\
 **CS50's Introduction to Programming with Python** · CS50, Harvard University · 2026 · [View certificate](https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf)
 
-<a href="https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q"><img src="./assets/badges/cert-py4e.svg" height="28" alt="Python for Everybody · University of Michigan"></a>\
+<a href="https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q"><img src="./assets/badges/cert-py4e.svg" height="38" alt="Python for Everybody · University of Michigan"></a>\
 **Programming for Everybody (Getting Started with Python)** · University of Michigan, via Coursera · October 2026 · [View certificate](https://www.coursera.org/account/accomplishments/verify/LM5BX10I1H5Q)
 
 ## Engineering Principles
@@ -123,11 +123,11 @@
 
 ## Connect
 
-<a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="28" alt="Connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/badges/linkedin.svg" height="38" alt="Connect on LinkedIn"></a>
 
 <picture>
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="./assets/footer-dark-mobile.svg">
   <source media="(max-width: 1011px)" srcset="./assets/footer-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img src="./assets/footer-light.svg" width="100%" alt="Learn, Build, Improve. Continuous learning. Responsible engineering.">
+  <img src="./assets/footer-light.svg" width="100%" alt="Learn. Build. Improve.">
 </picture>

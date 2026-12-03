@@ -21,3 +21,7 @@ Badge label colors use the brand hex values published in Simple Icons v16.39.0, 
 | REST APIs, Webhooks | Neutral technical icons, slate `#334155` | Generic concepts, not brands |
 | OSSU, MIT 6.100L, CS50P | Neutral cap, book, and award icons with institution colors | Institutional logos are not available under an open license |
 | Linux | Simple Icons Tux in black | The full-color Devicon Tux is too large for a badge |
+
+## Visual refresh — December 3, 2026
+
+The badges retain their source logos and brand accent colors unless noted below. The common neutral surface is a presentation choice, not a brand color. Docker and n8n marks were replaced with the Simple Icons develop SVG paths reviewed on this date; these are library-derived assets, not direct official downloads. Official references: [Docker brand guidelines](https://www.docker.com/company/newsroom/media-resources/) and [n8n brand guidelines](https://guidelines.n8n.design/logo). Other logo assets have not been individually re-verified against current official brand kits. The logo source table above records the original source inventory; Docker and n8n now use the replacement paths noted here.
