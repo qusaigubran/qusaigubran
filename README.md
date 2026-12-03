@@ -56,7 +56,7 @@ I work in **data operations and automation** while studying computer science thr
 <img src="./assets/technologies/google-analytics-4.svg" height="28" alt="Google Analytics 4"> <img src="./assets/technologies/google-tag-manager.svg" height="28" alt="Google Tag Manager">
 
 **Development & DevOps**  
-<img src="./assets/technologies/git.svg" height="28" alt="Git"> <img src="./assets/technologies/github.svg" height="28" alt="GitHub"> <img src="./assets/technologies/github-actions.svg" height="28" alt="GitHub Actions"> <img src="./assets/technologies/docker.svg" height="42" alt="Docker"> <img src="./assets/technologies/linux.svg" height="28" alt="Linux"> <img src="./assets/technologies/vscode.svg" height="28" alt="Visual Studio Code">
+<img src="./assets/technologies/git.svg" height="28" alt="Git"> <img src="./assets/technologies/github.svg" height="28" alt="GitHub"> <img src="./assets/technologies/github-actions.svg" height="28" alt="GitHub Actions"> <img src="./assets/technologies/docker.svg" height="28" alt="Docker"> <img src="./assets/technologies/linux.svg" height="28" alt="Linux"> <img src="./assets/technologies/vscode.svg" height="28" alt="Visual Studio Code">
 
 ## Course Certificates
 
