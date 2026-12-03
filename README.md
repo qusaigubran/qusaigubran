@@ -47,7 +47,7 @@ I work in **data operations and automation** while studying computer science thr
 <img src="./assets/signal/stack/html5.svg" height="28" alt="HTML5"> <img src="./assets/signal/stack/css3.svg" height="28" alt="CSS3"> <img src="./assets/signal/stack/react.svg" height="28" alt="React"> <img src="./assets/signal/stack/nextjs.svg" height="28" alt="Next.js"> <img src="./assets/signal/stack/nodejs.svg" height="28" alt="Node.js">
 
 **Data & Automation**  
-<img src="./assets/signal/stack/apollo-io.svg" height="28" alt="Apollo.io"> <img src="./assets/signal/stack/apollo-io-api.svg" height="28" alt="Apollo.io API"> <img src="./assets/signal/stack/n8n.svg" height="28" alt="n8n"> <img src="./assets/signal/stack/zoho-crm.svg" height="28" alt="Zoho CRM"> <img src="./assets/signal/stack/hubspot.svg" height="28" alt="HubSpot"> <img src="./assets/signal/stack/shopify-liquid.svg" height="28" alt="Shopify Liquid">
+<img src="./assets/signal/brand/apollo-io.svg" height="28" alt="Apollo.io"> <img src="./assets/signal/brand/apollo-io-api.svg" height="28" alt="Apollo.io API"> <img src="./assets/signal/brand/n8n.svg" height="28" alt="n8n"> <img src="./assets/signal/stack/zoho-crm.svg" height="28" alt="Zoho CRM"> <img src="./assets/signal/stack/hubspot.svg" height="28" alt="HubSpot"> <img src="./assets/signal/stack/shopify-liquid.svg" height="28" alt="Shopify Liquid">
 
 **Meta & Integrations**  
 <img src="./assets/signal/stack/meta-business-manager.svg" height="28" alt="Meta Business Manager"> <img src="./assets/signal/stack/meta-business-suite.svg" height="28" alt="Meta Business Suite"> <img src="./assets/signal/stack/meta-for-developers.svg" height="28" alt="Meta for Developers"> <img src="./assets/signal/stack/whatsapp-business-cloud-api.svg" height="28" alt="WhatsApp Business Cloud API"> <img src="./assets/signal/stack/webhooks.svg" height="28" alt="Webhooks">
@@ -56,7 +56,7 @@ I work in **data operations and automation** while studying computer science thr
 <img src="./assets/signal/stack/google-analytics-4.svg" height="28" alt="Google Analytics 4"> <img src="./assets/signal/stack/google-tag-manager.svg" height="28" alt="Google Tag Manager">
 
 **Development & DevOps**  
-<img src="./assets/signal/stack/git.svg" height="28" alt="Git"> <img src="./assets/signal/stack/github.svg" height="28" alt="GitHub"> <img src="./assets/signal/stack/github-actions.svg" height="28" alt="GitHub Actions"> <img src="./assets/signal/stack/docker.svg" height="28" alt="Docker"> <img src="./assets/signal/stack/linux.svg" height="28" alt="Linux"> <img src="./assets/signal/stack/vscode.svg" height="28" alt="Visual Studio Code">
+<img src="./assets/signal/stack/git.svg" height="28" alt="Git"> <img src="./assets/signal/stack/github.svg" height="28" alt="GitHub"> <img src="./assets/signal/stack/github-actions.svg" height="28" alt="GitHub Actions"> <img src="./assets/signal/brand/docker.svg" height="42" alt="Docker"> <img src="./assets/signal/stack/linux.svg" height="28" alt="Linux"> <img src="./assets/signal/stack/vscode.svg" height="28" alt="Visual Studio Code">
 
 ## Course Certificates
 
