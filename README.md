@@ -27,6 +27,12 @@ This profile is my learning record: what I'm studying, what I've built, and what
 
 Python · FastAPI · SQLite · pytest · Git · GitHub Actions
 
+## Also experienced with
+
+<img src="./assets/technologies/meta-business-manager.svg" height="36" alt="Meta Business Manager" title="Meta Business Manager"> <img src="./assets/technologies/whatsapp-business-cloud-api.svg" height="36" alt="WhatsApp Business Cloud API" title="WhatsApp Business Cloud API">
+
+Meta Business Manager · WhatsApp Business Cloud API
+
 ## Course Certificates
 
 <a href="https://certificates.cs50.io/da882037-2359-4827-85ff-7bb3cf4ea58a.pdf"><img src="./assets/credentials/cs50p.svg" height="28" alt="CS50 at Harvard University"></a>
