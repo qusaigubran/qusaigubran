@@ -19,7 +19,11 @@ This profile is my learning record: what I'm studying, what I've built, and what
 
 **[python-task-api](https://github.com/qusaigubran/python-task-api)** — Learning project. A small task-management REST API built with FastAPI and SQLite, tested with pytest and checked by GitHub Actions.
 
+**Rasora** — My main project, currently in private development.
+
 ## Used in public projects
+
+<img src="./assets/technologies/python.svg" height="36" alt="Python" title="Python"> <img src="./assets/technologies/fastapi.svg" height="36" alt="FastAPI" title="FastAPI"> <img src="./assets/technologies/sqlite.svg" height="36" alt="SQLite" title="SQLite"> <img src="./assets/technologies/git.svg" height="36" alt="Git" title="Git"> <img src="./assets/technologies/github-actions.svg" height="36" alt="GitHub Actions" title="GitHub Actions">
 
 Python · FastAPI · SQLite · pytest · Git · GitHub Actions
 
@@ -38,3 +42,7 @@ October 2026 · Course certificate via Coursera · [View certificate](https://ww
 ## Connect
 
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/social/linkedin.svg" height="28" alt="Connect on LinkedIn"></a>
+
+[Instagram](https://www.instagram.com/qusai.sys) · [YouTube](https://www.youtube.com/@QusaiCS) · [TikTok](https://www.tiktok.com/@qusai.sys)
+
+<img src="./assets/branding/footer.svg" width="100%" alt="">
