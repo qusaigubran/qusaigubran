@@ -49,6 +49,6 @@ October 2026 · Course certificate via Coursera · [View certificate](https://ww
 
 <a href="https://www.linkedin.com/in/qusaigubran/"><img src="./assets/social/linkedin.svg" height="28" alt="Connect on LinkedIn"></a>
 
-[Instagram](https://www.instagram.com/qusai.sys) · [YouTube](https://www.youtube.com/@QusaiCS) · [TikTok](https://www.tiktok.com/@qusai.sys)
+[YouTube — QUSILENT](https://www.youtube.com/@QusaiCS)
 
 <img src="./assets/branding/footer.svg" width="100%" alt="">
