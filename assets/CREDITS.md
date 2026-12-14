@@ -21,19 +21,7 @@ The custom profile graphics identify tools and learning activities only. No endo
 | react | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | nextjs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | nodejs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| apollo-io | [statussy SVG mirror](https://github.com/SmartScaleAI/statussy/blob/main/public/logos/apollo.svg); [Apollo identity](https://www.apollo.io/tech-blog/a-fresh-look-at-apollo-elevating-our-visual-identity) | Brand refresh applied; direct official file and exact color not independently confirmed |
-| apollo-io-api | [statussy SVG mirror](https://github.com/SmartScaleAI/statussy/blob/main/public/logos/apollo.svg); [Apollo identity](https://www.apollo.io/tech-blog/a-fresh-look-at-apollo-elevating-our-visual-identity) | Brand refresh applied; direct official file and exact color not independently confirmed |
-| n8n | [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/n8n/official-icon.svg); [n8n guidelines](https://guidelines.n8n.design/logo) | Updated symbol; custom badge not official lockup |
-| zoho-crm | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| hubspot | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| shopify-liquid | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| meta-business-manager | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| meta-business-suite | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| meta-for-developers | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| whatsapp-business-cloud-api | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
 | webhooks | Custom generic technical symbol | Not a branded product |
-| google-analytics-4 | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| google-tag-manager | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
 | git | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | github | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | github-actions | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
