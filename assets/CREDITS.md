@@ -9,25 +9,10 @@ The custom profile graphics identify tools and learning activities only. No endo
 | Asset | Recorded provenance | Verification status |
 | --- | --- | --- |
 | python | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| c | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| javascript | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| typescript | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | fastapi | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | sqlite | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| postgresql | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| rest-apis | Custom generic technical symbol | Not a branded product |
-| html5 | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| css3 | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| react | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| nextjs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| nodejs | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| webhooks | Custom generic technical symbol | Not a branded product |
 | git | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| github | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | github-actions | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
-| docker | [Logoforge mirror](https://github.com/terravidhal/logoforge/blob/main/logos/docker/official-lockup-horizontal.svg); [Docker guidelines](https://www.docker.com/company/newsroom/media-resources/) | Updated lockup; clear space/rendering not verified |
-| linux | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
-| vscode | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 
 Library references: [Devicon](https://github.com/devicons/devicon), [Simple Icons](https://github.com/simple-icons/simple-icons). Badge backgrounds are custom presentation colors, not a verified official palette inventory. Meta product labels use the shared Meta mark. LinkedIn uses the inherited Devicon asset.
 
