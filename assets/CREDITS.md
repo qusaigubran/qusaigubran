@@ -13,6 +13,8 @@ The custom profile graphics identify tools and learning activities only. No endo
 | sqlite | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | git | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
 | github-actions | Devicon v2.18.0 (MIT), historical source record | Inherited; current official artwork not individually compared |
+| meta-business-manager | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
+| whatsapp-business-cloud-api | Simple Icons v16.39.0 (CC0), historical source record | Inherited; current official artwork not individually compared |
 
 Library references: [Devicon](https://github.com/devicons/devicon), [Simple Icons](https://github.com/simple-icons/simple-icons). Badge backgrounds are custom presentation colors, not a verified official palette inventory. Meta product labels use the shared Meta mark. LinkedIn uses the inherited Devicon asset.
 
